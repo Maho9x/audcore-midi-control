@@ -8,7 +8,7 @@
 
 - 读取声核 `/channels`，按通道绘制推子、dB 数值、静音按钮，推子拖动实时下发 `gain_db`
 - MIDI CC 推子 / 按钮 → 音量、静音；支持「学习」绑定，静音可设自锁或点动
-  *目前仅支持 MIDI CC，暂不支持其他类型的 MIDI 输入
+  - 目前仅支持 MIDI CC，暂不支持其他类型的 MIDI 输入
 - 顶栏直接选择 MIDI 输入 / 输出设备（下拉列表），输出用于按钮 LED 反馈
 - 托盘常驻：隐藏即销毁窗口，进程留在托盘，CPU 占用可低至 0.1%
 - 界面缩放 100% / 125% / 150% / 200%，侧栏宽度与展开状态可调
@@ -27,7 +27,7 @@ rustup target add x86_64-pc-windows-gnu
 
 ## 运行
 
-双击 `dist\audcore-midi-control.exe`，或运行 `启动.vbs`。
+双击 `dist\audcore-midi-control.exe` 即可运行。
 
 首次连接需要在声核「设置 → API 连接管理」里允许本程序；授权凭证、配置与日志都写在
 `dist\data\`（`credential.txt` / `settings.json` / `app.log`），该目录不入库。

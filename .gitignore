@@ -17,3 +17,6 @@
 *.swp
 Thumbs.db
 desktop.ini
+
+# 验证脚本产生的截图
+/tools/*.png

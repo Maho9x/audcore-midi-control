@@ -1,0 +1,4 @@
+# 只声明目标平台；链接器用 PATH 里的 gcc（MinGW-w64），
+# 不写死本机绝对路径，换台机器 clone 下来即可编译。
+[build]
+target = "x86_64-pc-windows-gnu"

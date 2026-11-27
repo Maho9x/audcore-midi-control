@@ -1,0 +1,19 @@
+# 构建产物
+/target/
+/dist/
+
+# 本地便携工具链（2GB+，按 README 自行安装 Rust / MinGW）
+/toolchain/
+
+# 运行期数据：凭证、日志、用户配置
+/dist/data/
+
+# 内部交接文档，不入库
+/交接文档.md
+
+# 编辑器 / 系统杂项
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini

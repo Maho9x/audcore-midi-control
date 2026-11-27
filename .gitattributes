@@ -1,0 +1,9 @@
+# 统一换行，避免 Windows / MSYS 两边来回改动整个文件
+* text=auto
+# Windows 脚本保持 CRLF，避免 WSH / PowerShell 5.1 解析异常
+*.ps1 text eol=crlf
+*.vbs text eol=crlf
+# 二进制资源
+*.ico binary
+*.png binary
+*.bin binary

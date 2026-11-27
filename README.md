@@ -1,6 +1,6 @@
 # audcore-midi-control
 
-声核（AudCore）本地 API 的 MIDI 控制器桥接程序：把 MIDI CC 物理推子 / 按钮映射到声核通道的音量与静音。
+[声核（AudCore）](https://github.com/audcore/audcore-document) 本地 API 的 MIDI 控制器桥接程序：把 MIDI CC 物理推子 / 按钮映射到声核通道的音量与静音。
 纯 Win32 + GDI 自绘，不依赖任何 GUI 框架。
 本项目含 AI 量为 99%，主要功能已测试无异常
 

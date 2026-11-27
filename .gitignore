@@ -1,6 +1,8 @@
 # 构建产物
 /target/
 /dist/
+# 发布用的 exe 暂存目录
+/release/
 
 # 本地便携工具链（2GB+，按 README 自行安装 Rust / MinGW）
 /toolchain/

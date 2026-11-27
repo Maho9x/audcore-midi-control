@@ -27,10 +27,10 @@ rustup target add x86_64-pc-windows-gnu
 
 ## 运行
 
-双击 `dist\audcore-midi-control.exe` 即可运行。
+从 [Releases](https://github.com/Maho9x/audcore-midi-control/releases/latest) 下载可运行文件，双击即可运行，无需安装。
 
-首次连接需要在声核「设置 → API 连接管理」里允许本程序；授权凭证、配置与日志都写在
-`dist\data\`（`credential.txt` / `settings.json` / `app.log`），该目录不入库。
+首次连接需要在声核「设置 → API 连接管理」里允许本程序；授权凭证、配置与日志都写在 exe 同级的
+`data\`（`credential.txt` / `settings.json` / `app.log`）。
 
 ## 目录
 

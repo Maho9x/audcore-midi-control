@@ -3,6 +3,8 @@ name = "audcore-midi-control"
 version = "2.0.0"
 edition = "2021"
 description = "AudCore MIDI controller bridge (pure Win32)"
+license = "MIT"
+repository = "https://github.com/Maho9x/audcore-midi-control"
 
 [[bin]]
 name = "audcore-midi-control"

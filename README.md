@@ -52,3 +52,7 @@ tools/             界面验证脚本（截图 + 窗口消息模拟，非产品�
 ## 依赖
 
 仅 `serde` / `serde_json`；Win32 全部通过 `extern "system"` 直接调用。
+
+## 许可证
+
+[MIT](LICENSE) © 2026 Maho9x
